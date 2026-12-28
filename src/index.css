@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import "@fontsource-variable/manrope";
+@import "@fontsource-variable/outfit";
+
+/* ---------- Design system: change brand colours and type here ---------- */
+@theme {
+  --font-sans: "Manrope Variable", "Manrope", system-ui, sans-serif;
+  --font-logo: "Outfit Variable", var(--font-sans);
+  --color-forest: #155B38;
+  --color-forest-deep: #0F4429;
+  --color-leaf: #6EAA65;
+  --color-ivory: #F8F8F3;
+  --color-ink: #252A27;
+  --color-ink-soft: #56605A;
+  --color-beige: #D9C6A3;
+  --color-sand: #EFE7D6;
+  --color-line: #E2E1D6;
+  --shadow-soft: 0 1px 2px rgb(37 42 39 / .04), 0 12px 32px -12px rgb(37 42 39 / .14);
+  --ease-out-soft: cubic-bezier(.2,.7,.2,1);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 96px; color-scheme: light; }
+  body { margin: 0; background: var(--color-ivory); color: var(--color-ink); font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  h1, h2, h3 { font-weight: 700; letter-spacing: -.025em; line-height: 1.1; text-wrap: balance; }
+  p { text-wrap: pretty; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-leaf); outline-offset: 3px; border-radius: 4px; }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3rem); }
+  .band { padding-block: clamp(4rem, 8vw, 7.5rem); }
+  .h-display { font-size: clamp(2.5rem, 5.6vw, 4.5rem); line-height: 1.02; letter-spacing: -.04em; font-weight: 750; }
+  .h-page { font-size: clamp(2.25rem, 4.6vw, 3.75rem); line-height: 1.04; letter-spacing: -.035em; font-weight: 750; }
+  .h-section { font-size: clamp(1.85rem, 3.4vw, 2.85rem); letter-spacing: -.03em; }
+  .lead { font-size: clamp(1.075rem, 1.4vw, 1.25rem); line-height: 1.6; color: var(--color-ink-soft); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 50px; padding: .7rem 1.5rem; border-radius: 999px; font-weight: 700; font-size: 1rem; line-height: 1.2; transition: background-color .25s, color .25s, border-color .25s; text-align: center; }
+  .btn-primary { background: var(--color-forest); color: #fff; }
+  .btn-primary:hover { background: var(--color-forest-deep); }
+  .btn-outline { border: 1.5px solid rgb(21 91 56 / .35); color: var(--color-forest); }
+  .btn-outline:hover { border-color: var(--color-forest); background: #fff; }
+  .btn-light { background: #fff; color: var(--color-forest); }
+  .btn-light:hover { background: var(--color-sand); }
+  .btn-ghost { border: 1.5px solid rgb(255 255 255 / .45); color: #fff; }
+  .btn-ghost:hover { border-color: #fff; background: rgb(255 255 255 / .1); }
+  .btn-sm { min-height: 44px; padding: .5rem 1.05rem; font-size: .925rem; }
+  .link { font-weight: 700; color: var(--color-forest); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; text-decoration-color: rgb(21 91 56 / .3); transition: text-decoration-color .2s; }
+  .link:hover { text-decoration-color: currentColor; }
+  .field { width: 100%; min-height: 52px; border: 1.5px solid #CFCFC2; border-radius: 12px; background: #fff; padding: .75rem 1rem; font-size: 1rem; }
+  .field:hover { border-color: #A9AC9D; }
+  .field[aria-invalid="true"] { border-color: #B3372B; }
+  .zoom img { transition: transform .7s var(--ease-out-soft); }
+  .zoom:hover img, .group:hover .zoom img { transform: scale(1.04); }
+}
+
+@keyframes rise { from { transform: translateY(18px); } to { transform: none; } }
+.rise { animation: rise .9s var(--ease-out-soft) both; }
+dialog::backdrop { background: rgb(20 28 23 / .88); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

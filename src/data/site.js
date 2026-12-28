@@ -1,0 +1,28 @@
+// Company details used across the whole website. Edit here once.
+export const site = {
+  name: 'Chirag Enterprise',
+  tagline: 'Eco-friendly bags & packaging',
+  contactPerson: 'Darshan Shah',
+  phoneDisplay: '+91 95951 44495',
+  phoneLink: '+919595144495',
+  whatsapp: '919595144495',
+  email: 'invisobags@gmail.com',
+  description:
+    'Eco-friendly bags and customised packaging in non-woven, cotton and jute, for businesses, retailers, brands and gifting companies.',
+}
+
+/*
+  ENQUIRY FORM DELIVERY
+  ---------------------
+  While `endpoint` is empty, the form checks the visitor's details and then lets
+  them send the finished enquiry to you on WhatsApp or by email.
+
+  To receive enquiries straight in your inbox, create a free form at a service
+  such as Web3Forms or Formspree and fill in:
+    Web3Forms -> endpoint: 'https://api.web3forms.com/submit', extraFields: { access_key: 'YOUR-KEY' }
+    Formspree -> endpoint: 'https://formspree.io/f/YOUR-FORM-ID', extraFields: {}
+*/
+export const enquiryForm = {
+  endpoint: '',
+  extraFields: {},
+}
