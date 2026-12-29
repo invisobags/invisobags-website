@@ -9,6 +9,8 @@ export const site = {
   email: 'invisobags@gmail.com',
   city: 'Mumbai',
   region: 'Maharashtra',
+  // Places the company has already exported to
+  exportedTo: ['Dubai (UAE)', 'Sri Lanka', 'Maldives', 'Seychelles', 'Many countries in Africa', 'Australia', 'United States', 'Canada'],
   delivery: 'Pan-India delivery. Export orders welcome.',
   founded: 2018,
   founder: 'Darshan Shah',

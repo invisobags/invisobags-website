@@ -8,6 +8,6 @@ export const faqs = [
   { q: 'Can I enquire about a specific product?', a: 'Yes. Every product page has an enquiry button that opens WhatsApp with the product name already filled in.' },
   { q: 'Where is Chirag Enterprise based?', a: 'We are based in Mumbai, India.' },
   { q: 'Do you deliver across India?', a: 'Yes, we deliver pan-India. Share your city and pincode with your enquiry so we can confirm the delivery time and cost for your order.' },
-  { q: 'Do you accept export orders?', a: 'Yes, we are open to export orders. Tell us the product, quantity and destination country, and we will discuss the requirements and terms with you.', link: ['Send an export enquiry', '/contact'] },
+  { q: 'Do you accept export orders?', a: 'Yes. We have exported to Dubai, Sri Lanka, the Maldives, Seychelles, Australia, the United States, Canada and many countries in Africa, and we hold an Import Export Code (IEC). Tell us the product you need and your destination country.', link: ['Send an export enquiry', '/contact'] },
   { q: 'How can I request a quotation?', a: 'Use the enquiry form, message us on WhatsApp, call or email. Include the bag type, size, quantity and your logo or artwork. We will confirm price and delivery for your requirement.', link: ['Go to the enquiry form', '/contact'] },
 ]

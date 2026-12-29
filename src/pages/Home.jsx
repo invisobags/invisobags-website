@@ -2,6 +2,7 @@ import { Link } from 'react-router'
 import { categories } from '../data/categories.js'
 import { products, productBySlug, productPath, sectors } from '../data/products.js'
 import { founder } from '../data/founder.js'
+import { site } from '../data/site.js'
 import { productPhotos, sitePhoto } from '../lib/photos.js'
 import { FinalCta, Masonry, ProductGrid } from '../components/blocks.jsx'
 import { Portrait } from './Founder.jsx'
@@ -90,8 +91,10 @@ export default function Home() {
         <h2 className="h-section">Delivered Across India. Open to Export.</h2>
         <div className="mt-10 grid gap-10 md:grid-cols-2 lg:gap-16">
           <div className="border-t-2 border-forest/20 pt-6"><h3 className="text-2xl">Pan-India delivery</h3><p className="mt-3 max-w-md text-ink-soft">We are based in Mumbai and deliver to businesses across the country. Share your city and pincode, and we will confirm delivery for your order.</p><Link to="/contact" className="btn btn-primary mt-6">Get a Quote</Link></div>
-          <div className="border-t-2 border-forest/20 pt-6"><h3 className="text-2xl">Export orders</h3><p className="mt-3 max-w-md text-ink-soft">Buying from outside India? Tell us the product, quantity and destination country, and we will discuss the requirements and terms with you.</p><External href={waExport} className="btn btn-outline mt-6"><WhatsAppIcon /> Send an Export Enquiry</External></div>
+          <div className="border-t-2 border-forest/20 pt-6"><h3 className="text-2xl">Export orders</h3><p className="mt-3 max-w-md text-ink-soft">Buying from outside India? We already have export experience and hold an Import Export Code (IEC). Tell us which product you need and your destination country.</p><External href={waExport} className="btn btn-outline mt-6"><WhatsAppIcon /> Send an Export Enquiry</External></div>
         </div>
+        <div className="mt-12 rounded-3xl bg-white p-7 sm:p-10"><h3 className="text-lg">Where we have exported</h3>
+          <ul className="mt-5 grid grid-cols-2 gap-x-8 gap-y-4 text-lg leading-snug font-bold text-forest sm:text-xl lg:grid-cols-4">{site.exportedTo.map((x) => <li key={x}>{x}</li>)}</ul></div>
       </div></section>
 
       <section className="band bg-white"><div className="wrap">
