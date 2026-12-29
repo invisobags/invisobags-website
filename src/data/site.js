@@ -9,6 +9,7 @@ export const site = {
   email: 'invisobags@gmail.com',
   city: 'Mumbai',
   region: 'Maharashtra',
+  delivery: 'Pan-India delivery. Export orders welcome.',
   founded: 2018,
   founder: 'Darshan Shah',
   // Google Search Console: paste only the code from content="..." in Google's HTML tag

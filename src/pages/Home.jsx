@@ -5,7 +5,8 @@ import { founder } from '../data/founder.js'
 import { productPhotos, sitePhoto } from '../lib/photos.js'
 import { FinalCta, Masonry, ProductGrid } from '../components/blocks.jsx'
 import { Portrait } from './Founder.jsx'
-import { Icon, Photo } from '../components/ui.jsx'
+import { waExport } from '../lib/links.js'
+import { External, Icon, Photo, WhatsAppIcon } from '../components/ui.jsx'
 
 const reasons = [
   ['Customization', 'Different sizes, colours, patterns and printing options.'],
@@ -83,6 +84,14 @@ export default function Home() {
             <div><h3 className="text-lg leading-snug">{s.name}</h3><p className="mt-1.5 text-base text-ink-soft">{s.text}</p>
               <p className="mt-2 flex flex-col text-base">{s.picks.map((x) => <Link key={x} to={productPath(productBySlug[x])} className="py-0.5 font-bold text-forest hover:underline">{productBySlug[x].name}</Link>)}</p></div></li>)}
         </ul>
+      </div></section>
+
+      <section className="band bg-sand"><div className="wrap">
+        <h2 className="h-section">Delivered Across India. Open to Export.</h2>
+        <div className="mt-10 grid gap-10 md:grid-cols-2 lg:gap-16">
+          <div className="border-t-2 border-forest/20 pt-6"><h3 className="text-2xl">Pan-India delivery</h3><p className="mt-3 max-w-md text-ink-soft">We are based in Mumbai and deliver to businesses across the country. Share your city and pincode, and we will confirm delivery for your order.</p><Link to="/contact" className="btn btn-primary mt-6">Get a Quote</Link></div>
+          <div className="border-t-2 border-forest/20 pt-6"><h3 className="text-2xl">Export orders</h3><p className="mt-3 max-w-md text-ink-soft">Buying from outside India? Tell us the product, quantity and destination country, and we will discuss the requirements and terms with you.</p><External href={waExport} className="btn btn-outline mt-6"><WhatsAppIcon /> Send an Export Enquiry</External></div>
+        </div>
       </div></section>
 
       <section className="band bg-white"><div className="wrap">

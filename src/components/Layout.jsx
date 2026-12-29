@@ -89,6 +89,7 @@ function Footer() {
           <ul>
             <li className="py-1.5 text-white/80">{site.contactPerson}</li>
             <li className="py-1.5 text-white/80">{site.city}, India</li>
+            <li className="py-1.5 text-white/80">{site.delivery}</li>
             <li><a href={`tel:${site.phoneLink}`} className={a}>{site.phoneDisplay}</a></li>
             <li><a href={mailLink('Enquiry')} className={a}>{site.email}</a></li>
             <li className="mt-4"><External href={waGeneral} className="btn btn-light btn-sm"><WhatsAppIcon size={18} /> Chat on WhatsApp</External></li>

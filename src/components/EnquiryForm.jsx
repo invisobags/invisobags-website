@@ -76,7 +76,7 @@ export default function EnquiryForm({ product = '' }) {
         </Field>
         <Field id="quantity" label="Quantity Required" optional><input {...bind('quantity')} inputMode="numeric" /></Field>
       </div>
-      <Field id="message" label="Message / Requirements" error={errors.message}><textarea {...bind('message')} rows={5} placeholder="Size, colour, printing, and where the bags will be used" /></Field>
+      <Field id="message" label="Message / Requirements" error={errors.message}><textarea {...bind('message')} rows={5} placeholder="Size, colour, printing, and your delivery city or country" /></Field>
       <div><button type="submit" disabled={status === 'sending'} className="btn btn-primary w-full sm:w-auto disabled:opacity-60">{status === 'sending' ? 'Sending…' : 'Submit Enquiry'}</button></div>
       <div ref={panel} tabIndex={-1} aria-live="polite" className="outline-none">
         {status === 'ready' && <div className="rounded-2xl bg-sand p-6"><p className="text-xl font-bold">One last step: send your enquiry</p><p className="mt-2">Your details are filled in. Choose WhatsApp or email, then press send there. Nothing reaches us until you do.</p>{channels}<p className="mt-4 text-base">Or write to {site.email} or call {site.phoneDisplay}.</p></div>}
