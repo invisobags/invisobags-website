@@ -3,6 +3,7 @@ import { guides } from '../data/guides.js'
 import { inCategory, products, productBySlug, productPath } from '../data/products.js'
 import { faqs } from '../data/faqs.js'
 import { site } from '../data/site.js'
+import { postBySlug, postPhoto, posts } from './blog.js'
 import { productPhotos, sitePhoto } from './photos.js'
 
 const pages = {
@@ -12,15 +13,18 @@ const pages = {
   '/founder': ['Darshan Shah, Founder | Chirag Enterprise', 'Darshan Shah founded Chirag Enterprise in 2018 and has 17 years in the packaging business. Read about his approach to customised bags and packaging.'],
   '/gallery': ['Bag Photo Gallery: Jute, Cotton, Non-Woven | Chirag Enterprise', 'See the Chirag Enterprise range: non-woven, metallic, cake and thermal bags, cotton totes, jute bags, drawstring bags, pouches and suit covers.'],
   '/contact': ['Get a Custom Bag Quote in Mumbai | Chirag Enterprise', 'Get a quote for customised bags and packaging from Mumbai, with pan-India delivery and export orders. Call or WhatsApp +91 95951 44495.'],
+  '/blog': ['Bag & Packaging Guides for Businesses | Chirag Enterprise', 'Guides for businesses buying customised bags: fabric weights, sizes, printing methods, gifting, food delivery and ordering, from Chirag Enterprise in Mumbai.'],
   '/sitemap': ['Sitemap | Chirag Enterprise', 'All pages on the Chirag Enterprise website: every bag category and product, plus company, gallery, FAQ and contact pages.'],
   '/faq': ['Custom Bag FAQs: Printing, Sizes, MOQ | Chirag Enterprise', 'Answers on logo printing, sizes, minimum order quantities, pan-India delivery, export orders and quotations for customised bags from Chirag Enterprise.'],
 }
 
-export const allPaths = [...Object.keys(pages), ...categories.map((c) => `/products/${c.slug}`), ...products.map(productPath)]
+export const allPaths = [...Object.keys(pages), ...categories.map((c) => `/products/${c.slug}`), ...products.map(productPath), ...posts.map((p) => `/blog/${p.slug}`)]
 
 export function getMeta(path) {
   const p = path.length > 1 ? path.replace(/\/$/, '') : path
   if (pages[p]) return { title: pages[p][0], description: pages[p][1] }
+  const post = p.startsWith('/blog/') && postBySlug[p.slice(6)]
+  if (post) return { title: `${post.title}${post.title.length <= 46 ? ' | Chirag Enterprise' : ''}`, description: post.description, post }
   const [, , cat, prod] = p.split('/')
   const product = prod && productBySlug[prod]
   if (p.startsWith('/products/') && product?.category === cat) {
@@ -44,6 +48,7 @@ export const pageImages = (path) => {
   const [, root, cat, prod] = path.split('/')
   if (root === 'products' && prod) return productPhotos(productBySlug[prod]).map((x) => x.src)
   if (root === 'products' && cat) return inCategory(cat).map((p) => productPhotos(p)[0]?.src).filter(Boolean)
+  if (root === 'blog' && cat) return [postPhoto(postBySlug[cat]).src]
   return path === '/' ? [sitePhoto('custom-jute-and-cotton-bags')] : []
 }
 
@@ -70,6 +75,10 @@ export function getJsonLd(path, origin) {
     if (cat) trail.push([categoryBySlug[cat].name, `/products/${cat}`])
     if (prod) trail.push([productBySlug[prod].name, path])
     out.push({ '@type': 'BreadcrumbList', itemListElement: trail.map(([name, x], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(x) })) })
+  } else if (root === 'blog' && cat) {
+    const p = postBySlug[cat]
+    out.push({ '@type': 'BlogPosting', headline: p.title, description: p.description, datePublished: p.date, dateModified: p.date, image: abs(postPhoto(p).src), url: abs(path), mainEntityOfPage: abs(path), inLanguage: 'en-IN', author: { '@type': 'Organization', ...org, name: site.name, url: abs('/') }, publisher: { '@type': 'Organization', ...org, name: site.name, logo: abs('/logo.png') } },
+      { '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], ['Blog', '/blog'], [p.title, path]].map(([name, x], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(x) })) })
   } else if (path !== '/') out.push({ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'], [getMeta(path).title.split(/[:|,]/)[0].trim(), path]].map(([name, x], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(x) })) })
   return out.map((o) => ({ '@context': 'https://schema.org', ...o }))
 }

@@ -1,0 +1,27 @@
+name: Publish scheduled blog posts
+on:
+  schedule:
+    - cron: '37 3 * * *' # every day at about 9:07 am India time
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/publish-blog.yml']
+permissions:
+  contents: write
+concurrency: publish-blog
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --ignore-scripts
+      - run: node scripts/blog-due.mjs
+      - name: Save, so the website rebuilds
+        run: |
+          git diff --quiet content/last-published.txt && exit 0
+          git config user.name "Blog publisher"
+          git config user.email "noreply@anthropic.com"
+          git add content/last-published.txt
+          git commit -m "Publish scheduled blog post"
+          git push

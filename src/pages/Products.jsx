@@ -4,6 +4,7 @@ import { categories, categoryBySlug } from '../data/categories.js'
 import { inCategory, orderGuide, products, productBySlug } from '../data/products.js'
 import { waProduct } from '../lib/links.js'
 import { guides } from '../data/guides.js'
+import { postsFor } from '../lib/blog.js'
 import { FaqList, FinalCta, ProductGrid } from '../components/blocks.jsx'
 import { Crumbs, External, Icon, Photo, WhatsAppIcon } from '../components/ui.jsx'
 import { specRows } from './ProductDetail.jsx'
@@ -58,6 +59,7 @@ export function Category() {
           <h3 className="mt-9 text-lg">Other categories</h3><ul className="mt-2">{categories.filter((x) => x !== c).map((x) => <li key={x.slug}><Link to={`/products/${x.slug}`} className="inline-block py-1.5 font-semibold text-forest hover:underline underline-offset-4">{x.name}</Link></li>)}</ul></div>
         <FaqList items={guides[c.slug].map(([q, a]) => ({ q, a }))} />
       </div></section>
+      {postsFor(c.slug).length > 0 && <section className="band bg-white"><div className="wrap grid gap-8 lg:grid-cols-[1fr_2fr] lg:gap-20"><h2 className="h-section">Guides for Buyers</h2><ul className="border-t border-line">{postsFor(c.slug).slice(0, 5).map((p) => <li key={p.slug} className="border-b border-line py-4"><Link to={`/blog/${p.slug}`} className="text-lg font-bold hover:text-forest hover:underline underline-offset-4">{p.title}</Link></li>)}</ul></div></section>}
       <FinalCta />
     </>
   )

@@ -28,3 +28,8 @@ React, Vite and Tailwind CSS. Every page is saved as ready-made HTML, so it load
 | Google Search Console code | googleVerification in src/data/site.js |
 | Small photo versions | src/assets/thumbs/<product-slug>/ (480 px wide, same file name, optional) |
 | Colours and fonts | top of src/index.css |
+
+## Blog
+Articles are in content/blog, one file each. The `date` at the top decides when it appears (India time).
+A daily GitHub job (.github/workflows/publish-blog.yml, about 9 am) publishes whatever is due. To run it by hand: GitHub > Actions > Publish scheduled blog posts > Run workflow.
+To see every article before its date: `BLOG_DATE=2027-12-31 npm run dev`

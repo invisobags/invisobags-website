@@ -6,7 +6,7 @@ import { waGeneral, mailLink } from '../lib/links.js'
 import { getMeta } from '../lib/meta.js'
 import { External, Icon, Logo, WhatsAppIcon } from './ui.jsx'
 
-const nav = [['Home', '/'], ['Our Products', '/products'], ['About Us', '/about'], ['Founder', '/founder'], ['Gallery', '/gallery'], ['Contact Us', '/contact']]
+const nav = [['Home', '/'], ['Our Products', '/products'], ['About Us', '/about'], ['Founder', '/founder'], ['Gallery', '/gallery'], ['Blog', '/blog'], ['Contact Us', '/contact']]
 const navCls = ({ isActive }) => `py-2 text-[.98rem] font-semibold transition-colors hover:text-forest ${isActive ? 'text-forest' : 'text-ink'}`
 
 function ProductsMenu() {
@@ -47,7 +47,7 @@ function Header() {
       <div className="wrap flex h-[76px] items-center justify-between gap-6">
         <Link to="/" aria-label="Chirag Enterprise, home"><Logo /></Link>
         <nav aria-label="Main" className="hidden xl:block">
-          <ul className="flex items-center gap-7">
+          <ul className="flex items-center gap-6">
             {nav.map(([label, to]) => to === '/products' ? <ProductsMenu key={to} /> : <li key={to}><NavLink to={to} end={to === '/'} className={navCls}>{label}</NavLink></li>)}
           </ul>
         </nav>
