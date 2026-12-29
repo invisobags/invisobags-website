@@ -83,7 +83,7 @@ function Footer() {
     <footer className="bg-forest-deep text-white">
       <div className="wrap grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.2fr_1.3fr]">
         <div><Logo light /><p className="mt-5 max-w-xs text-white/80">{site.description}</p></div>
-        <div><h2 className={h}>Explore</h2><ul>{[...nav, ['FAQs', '/faq']].map(([l, to]) => <li key={to}><Link to={to} className={a}>{l}</Link></li>)}</ul></div>
+        <div><h2 className={h}>Explore</h2><ul>{[...nav, ['FAQs', '/faq'], ['Sitemap', '/sitemap']].map(([l, to]) => <li key={to}><Link to={to} className={a}>{l}</Link></li>)}</ul></div>
         <div><h2 className={h}>Products</h2><ul>{categories.map((c) => <li key={c.slug}><Link to={`/products/${c.slug}`} className={a}>{c.name}</Link></li>)}</ul></div>
         <div><h2 className={h}>Contact</h2>
           <ul>

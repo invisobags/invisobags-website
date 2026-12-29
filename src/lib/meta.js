@@ -10,6 +10,7 @@ const pages = {
   '/founder': ['Darshan Shah, Founder | Chirag Enterprise', 'Meet Darshan Shah, founder of Chirag Enterprise and your contact for customised bags and packaging.'],
   '/gallery': ['Product Gallery | Chirag Enterprise', 'See the Chirag Enterprise range: non-woven, metallic, cake and thermal bags, cotton totes, jute bags, drawstring bags, pouches and suit covers.'],
   '/contact': ['Contact & Get a Quote | Chirag Enterprise', 'Request a quotation for customised bags and packaging. Call or WhatsApp +91 95951 44495, or send an enquiry to Chirag Enterprise.'],
+  '/sitemap': ['Sitemap | Chirag Enterprise', 'All pages on the Chirag Enterprise website: every bag category and product, plus company, gallery, FAQ and contact pages.'],
   '/faq': ['Frequently Asked Questions | Chirag Enterprise', 'Answers on logo printing, sizes, minimum order quantities and quotations for customised bags from Chirag Enterprise.'],
 }
 
