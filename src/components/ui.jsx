@@ -21,10 +21,10 @@ export const Logo = ({ light }) => (
 )
 
 // Main photo of a product, or any photo object from productPhotos()
-export function Photo({ product, photo, className = '', eager, style }) {
+export function Photo({ product, photo, className = '', eager, style, sizes = '(min-width: 1280px) 300px, (min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw' }) {
   const p = photo || productPhotos(product)[0]
   if (!p) return <span className={`grid place-items-center bg-sand p-6 text-center text-base text-ink-soft ${className}`}>Photo to be added</span>
-  return <img src={p.src} alt={p.alt} loading={eager ? 'eager' : 'lazy'} style={style} className={className} />
+  return <img src={p.src} srcSet={p.small ? `${p.small} 480w, ${p.src} 1000w` : undefined} sizes={p.small ? sizes : undefined} alt={p.alt} loading={eager ? 'eager' : 'lazy'} style={style} className={className} />
 }
 
 export const Crumbs = ({ trail }) => (

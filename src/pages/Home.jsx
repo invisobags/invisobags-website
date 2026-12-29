@@ -37,11 +37,11 @@ export default function Home() {
             <ul className="mt-10 grid gap-x-6 gap-y-3 border-t border-line pt-6 text-[.975rem] leading-snug font-semibold sm:grid-cols-3"><li>Sustainable Packaging Solutions</li><li>Custom Branding & Printing</li><li>Quality-Focused Products</li></ul>
           </div>
         </div>
-        <div className="relative min-h-[88vw] sm:min-h-[70vw] lg:min-h-0"><img src={sitePhoto('hero')} alt="Chirag Enterprise branded jute bag and a printed cotton bag with green handles" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-[35%_60%]" /></div>
+        <div className="relative min-h-[88vw] sm:min-h-[70vw] lg:min-h-0"><img src={sitePhoto('custom-jute-and-cotton-bags')} srcSet={`${sitePhoto('custom-jute-and-cotton-bags-800')} 800w, ${sitePhoto('custom-jute-and-cotton-bags')} 1700w`} sizes="(min-width: 1024px) 51vw, 100vw" alt="Chirag Enterprise branded jute bag and a printed cotton bag with green handles" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-[35%_60%]" /></div>
       </section>
 
       <section className="band"><div className="wrap grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
-        <img src={pick('non-woven-sheet-bags').src} alt="Floral printed sheet bag made for a jeweller" loading="lazy" className="aspect-[5/4] w-full rounded-3xl object-cover object-[50%_72%]" />
+        <img src={pick('non-woven-sheet-bags').src} srcSet={`${pick('non-woven-sheet-bags').small} 480w, ${pick('non-woven-sheet-bags').src} 1000w`} sizes="(min-width: 1024px) 560px, 92vw" alt="Floral printed sheet bag made for a jeweller" loading="lazy" className="aspect-[5/4] w-full rounded-3xl object-cover object-[50%_72%]" />
         <div><h2 className="h-section">Your Partner in Smarter Packaging Solutions</h2>
           <p className="lead mt-6">At Chirag Enterprise, we offer a diverse range of bags and packaging solutions designed for businesses, retailers, gifting and everyday applications. From customized non-woven and cotton bags to premium jute bags and specialized packaging, our focus is on delivering products that combine functionality, presentation and brand visibility.</p>
           <Link to="/about" className="btn btn-outline mt-8">About Us</Link></div>
@@ -79,7 +79,7 @@ export default function Home() {
         <h2 className="h-section">Made for the Way You Do Business</h2><p className="lead mt-4 max-w-2xl">Where our bags are used, and a good place to start for each.</p>
         <ul className="mt-12 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">
           {sectors.map((s) => <li key={s.name} className="grid grid-cols-[96px_1fr] gap-5 border-t border-line py-7">
-            <span className="h-24 w-24 overflow-hidden rounded-2xl bg-white"><Photo product={productBySlug[s.picks[0]]} className="h-full w-full object-cover" /></span>
+            <span className="h-24 w-24 overflow-hidden rounded-2xl bg-white"><Photo sizes="96px" product={productBySlug[s.picks[0]]} className="h-full w-full object-cover" /></span>
             <div><h3 className="text-lg leading-snug">{s.name}</h3><p className="mt-1.5 text-base text-ink-soft">{s.text}</p>
               <p className="mt-2 flex flex-col text-base">{s.picks.map((x) => <Link key={x} to={productPath(productBySlug[x])} className="py-0.5 font-bold text-forest hover:underline">{productBySlug[x].name}</Link>)}</p></div></li>)}
         </ul>

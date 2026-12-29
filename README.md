@@ -23,5 +23,8 @@ React, Vite and Tailwind CSS. Every page is saved as ready-made HTML, so it load
 | Founder biography | src/data/founder.js (set verified: true once approved) |
 | Logo | src/assets/site/logo.png, plus favicon.png and apple-touch-icon.png in public |
 | Founder portrait | add src/assets/site/founder.jpg |
-| Product photos | src/assets/products/<product-slug>/01.webp, 02.webp ... (jpg and png also work) |
+| Product photos | src/assets/products/<product-slug>/<product-slug>-01.webp, -02.webp ... (jpg and png also work) |
+| Buyer questions on category pages | src/data/guides.js |
+| Google Search Console code | googleVerification in src/data/site.js |
+| Small photo versions | src/assets/thumbs/<product-slug>/ (480 px wide, same file name, optional) |
 | Colours and fonts | top of src/index.css |

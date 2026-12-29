@@ -7,6 +7,10 @@ export const site = {
   phoneLink: '+919595144495',
   whatsapp: '919595144495',
   email: 'invisobags@gmail.com',
+  founded: 2018,
+  founder: 'Darshan Shah',
+  // Google Search Console: paste only the code from content="..." in Google's HTML tag
+  googleVerification: '',
   description:
     'Eco-friendly bags and customised packaging in non-woven, cotton and jute, for businesses, retailers, brands and gifting companies.',
 }

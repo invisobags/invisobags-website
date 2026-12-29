@@ -29,7 +29,7 @@ export function Masonry({ photos }) {
       <div className="columns-2 gap-3 sm:gap-5 md:columns-3 xl:columns-4">
         {photos.map((p, n) => (
           <button key={p.src} type="button" onClick={() => setI(n)} aria-label={`Enlarge photo: ${p.alt}`} className="zoom group relative mb-3 block w-full break-inside-avoid overflow-hidden rounded-2xl bg-white sm:mb-5">
-            <Photo photo={p} className="block h-auto w-full" style={{ aspectRatio: 'auto 1 / 1' }} />
+            <Photo photo={p} sizes="(min-width: 1280px) 290px, (min-width: 768px) 31vw, 47vw" className="block h-auto w-full" style={{ aspectRatio: 'auto 1 / 1' }} />
             <span className="absolute inset-x-0 bottom-0 hidden bg-ink/80 px-4 py-2.5 text-left text-[.95rem] font-semibold text-white group-hover:block group-focus-visible:block">{p.product.name}</span>
           </button>
         ))}
