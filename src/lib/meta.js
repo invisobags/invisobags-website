@@ -7,7 +7,7 @@ const pages = {
   '/': ['Custom Eco-Friendly Bags & Packaging | Chirag Enterprise', 'Customised non-woven, cotton and jute bags, pouches and suit covers for retail, corporate gifting, events and food delivery. Explore the range and enquire.'],
   '/products': ['Our Products: Custom Printed Bags | Chirag Enterprise', 'Browse 28 styles across non-woven bags, cotton totes, jute bags, drawstring bags, pouches and suit covers. Filter by category and enquire on WhatsApp.'],
   '/about': ['About Us | Chirag Enterprise', 'Chirag Enterprise specialises in eco-friendly bags and customised packaging in non-woven, cotton and jute for businesses, retailers and gifting.'],
-  '/founder': ['Darshan Shah, Founder | Chirag Enterprise', 'Meet Darshan Shah, founder of Chirag Enterprise and your contact for customised bags and packaging.'],
+  '/founder': ['Darshan Shah, Founder | Chirag Enterprise', 'Darshan Shah founded Chirag Enterprise in 2018 and has 17 years in the packaging business. Read about his approach to customised bags and packaging.'],
   '/gallery': ['Product Gallery | Chirag Enterprise', 'See the Chirag Enterprise range: non-woven, metallic, cake and thermal bags, cotton totes, jute bags, drawstring bags, pouches and suit covers.'],
   '/contact': ['Contact & Get a Quote | Chirag Enterprise', 'Request a quotation for customised bags and packaging. Call or WhatsApp +91 95951 44495, or send an enquiry to Chirag Enterprise.'],
   '/sitemap': ['Sitemap | Chirag Enterprise', 'All pages on the Chirag Enterprise website: every bag category and product, plus company, gallery, FAQ and contact pages.'],

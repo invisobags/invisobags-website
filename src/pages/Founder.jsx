@@ -22,6 +22,7 @@ export default function Founder() {
         <Portrait />
         <div className="md:pb-6"><p className="text-lg font-bold text-forest">{founder.role}</p><h1 className="h-display mt-3">{founder.name}</h1>
           <h2 className="sr-only">{intro.title}</h2><p className="lead mt-7 max-w-xl">{intro.text}</p>
+          <dl className="mt-8 flex flex-wrap gap-x-12 gap-y-5 border-t border-line pt-6">{founder.facts.map(([n, t]) => <div key={n} className="flex flex-col-reverse"><dt className="text-ink-soft">{t}</dt><dd className="text-3xl font-bold tracking-tight text-forest">{n}</dd></div>)}</dl>
           <Link to="/contact" className="btn btn-primary mt-8">Get in Touch</Link></div>
       </section>
       <section className="band bg-white"><div className="wrap">
