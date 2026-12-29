@@ -6,12 +6,12 @@ import { site } from '../data/site.js'
 import { productPhotos, sitePhoto } from './photos.js'
 
 const pages = {
-  '/': ['Custom Eco-Friendly Bags & Packaging | Chirag Enterprise', 'Customised non-woven, cotton and jute bags, pouches and suit covers for retail, corporate gifting, events and food delivery. Explore the range and enquire.'],
+  '/': ['Custom Jute, Cotton & Non-Woven Bags, Mumbai | Chirag Enterprise', 'Mumbai-based supplier of customised non-woven, cotton and jute bags, pouches and suit covers for retail, gifting, events and food delivery. Get a quote.'],
   '/products': ['Our Products: Custom Printed Bags | Chirag Enterprise', 'Browse 28 styles across non-woven bags, cotton totes, jute bags, drawstring bags, pouches and suit covers. Filter by category and enquire on WhatsApp.'],
-  '/about': ['About Us: Custom Bag & Packaging Company | Chirag Enterprise', 'Chirag Enterprise specialises in eco-friendly bags and customised packaging in non-woven, cotton and jute for businesses, retailers and gifting.'],
+  '/about': ['About Our Custom Bag Company in Mumbai | Chirag Enterprise', 'Chirag Enterprise in Mumbai specialises in eco-friendly bags and customised packaging in non-woven, cotton and jute. Founded in 2018 by Darshan Shah.'],
   '/founder': ['Darshan Shah, Founder | Chirag Enterprise', 'Darshan Shah founded Chirag Enterprise in 2018 and has 17 years in the packaging business. Read about his approach to customised bags and packaging.'],
   '/gallery': ['Bag Photo Gallery: Jute, Cotton, Non-Woven | Chirag Enterprise', 'See the Chirag Enterprise range: non-woven, metallic, cake and thermal bags, cotton totes, jute bags, drawstring bags, pouches and suit covers.'],
-  '/contact': ['Contact Us for a Custom Bag Quote | Chirag Enterprise', 'Request a quotation for customised bags and packaging. Call or WhatsApp +91 95951 44495, or send an enquiry to Chirag Enterprise.'],
+  '/contact': ['Get a Custom Bag Quote in Mumbai | Chirag Enterprise', 'Request a quotation for customised bags and packaging in Mumbai. Call or WhatsApp +91 95951 44495, or send an enquiry to Chirag Enterprise.'],
   '/sitemap': ['Sitemap | Chirag Enterprise', 'All pages on the Chirag Enterprise website: every bag category and product, plus company, gallery, FAQ and contact pages.'],
   '/faq': ['Custom Bag FAQs: Printing, Sizes, MOQ | Chirag Enterprise', 'Answers on logo printing, sizes, minimum order quantities and quotations for customised bags from Chirag Enterprise.'],
 }
@@ -54,7 +54,7 @@ export function getJsonLd(path, origin) {
   const person = { '@type': 'Person', '@id': abs('/founder#person'), name: site.founder, jobTitle: 'Founder', url: abs('/founder'), worksFor: org }
   const out = []
   if (path === '/') out.push(
-    { '@type': 'Organization', ...org, name: site.name, url: abs('/'), logo: abs('/logo.png'), image: abs('/share.jpg'), email: site.email, telephone: site.phoneLink, description: site.description, foundingDate: String(site.founded), founder: person,
+    { '@type': 'Organization', ...org, name: site.name, url: abs('/'), logo: abs('/logo.png'), image: abs('/share.jpg'), email: site.email, telephone: site.phoneLink, description: site.description, foundingDate: String(site.founded), address: { '@type': 'PostalAddress', addressLocality: site.city, addressRegion: site.region, addressCountry: 'IN' }, founder: person,
       knowsAbout: categories.map((c) => c.name), contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: site.phoneLink, email: site.email, areaServed: 'IN' } },
     { '@type': 'WebSite', name: site.name, url: abs('/'), inLanguage: 'en-IN', publisher: org })
   if (path === '/founder') out.push({ '@type': 'ProfilePage', mainEntity: person })

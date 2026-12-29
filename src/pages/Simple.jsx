@@ -24,7 +24,7 @@ export function About() {
     <>
       <section className="wrap grid items-center gap-10 pt-12 pb-20 md:pt-20 lg:grid-cols-[1.1fr_1fr] lg:gap-20">
         <div><h1 className="h-page">Building Better Packaging Solutions.</h1><p className="lead mt-6">Chirag Enterprise specializes in eco-friendly bags and packaging solutions, offering a diverse range of products made from non-woven, cotton and jute materials. We focus on customized packaging solutions that help businesses present their brands through practical, reusable and visually appealing products.</p>
-          <p className="mt-4 text-ink-soft">The company was founded in 2018 by <Link to="/founder" className="link">Darshan Shah</Link>, who has 17 years in the packaging business.</p>
+          <p className="mt-4 text-ink-soft">Based in Mumbai, the company was founded in 2018 by <Link to="/founder" className="link">Darshan Shah</Link>, who has 17 years in the packaging business.</p>
           <div className="mt-8 flex flex-wrap gap-3"><Link to="/products" className="btn btn-primary">Explore Our Products</Link><Link to="/founder" className="btn btn-outline">Meet the Founder</Link></div></div>
         <div className="grid grid-cols-2 gap-3 sm:gap-5"><Photo eager photo={ph('designer-jute-bags')} className="aspect-square w-full rounded-2xl object-cover" /><Photo eager photo={ph('non-woven-metallic-bags')} className="aspect-square w-full rounded-2xl object-cover" /><Photo eager photo={ph('makeup-pouches')} className="col-span-2 aspect-[2/1] w-full rounded-2xl object-cover object-[50%_60%]" /></div>
       </section>
@@ -66,6 +66,7 @@ export function Contact() {
           <dl className="mt-9 border-t border-line">
             <div className={row}><dt className="text-ink-soft">Company</dt><dd className="text-xl font-bold">{site.name}</dd></div>
             <div className={row}><dt className="text-ink-soft">Contact person</dt><dd className="text-xl font-bold">{site.contactPerson}</dd></div>
+            <div className={row}><dt className="text-ink-soft">Location</dt><dd className="text-xl font-bold">{site.city}, India</dd></div>
             <div className={row}><dt className="text-ink-soft">Phone</dt><dd><a href={`tel:${site.phoneLink}`} className="text-xl font-bold hover:text-forest hover:underline">{site.phoneDisplay}</a></dd></div>
             <div className={row}><dt className="text-ink-soft">Email</dt><dd><a href={mailLink('Enquiry')} className="text-xl font-bold break-words hover:text-forest hover:underline">{site.email}</a></dd></div>
           </dl>

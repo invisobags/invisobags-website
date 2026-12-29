@@ -10,7 +10,7 @@ export const categories = [
       ['Reusable', 'Bags your customers can keep using, with your brand on them.'],
     ],
     custom: 'Choose the size, colour and print. Minimum order quantities are listed on each product where they apply.',
-    seoTitle: 'Customized Non-Woven Bags Supplier | Chirag Enterprise',
+    seoTitle: 'Non-Woven Bag Supplier in Mumbai | Chirag Enterprise',
     seoDescription: 'Custom printed non-woven bags in 60–120 GSM: standard, metallic, sparkle, cake and sweet bags, sheet bags and thermal delivery bags. Enquire for a quote.',
   },
   {
@@ -23,7 +23,7 @@ export const categories = [
       ['Colour combinations', 'Dual colour totes come in seven contrast shades.'],
     ],
     custom: 'Share your logo or artwork and the style you prefer. We will discuss the print and colours that suit it.',
-    seoTitle: 'Customized Cotton Tote Bags for Brands | Chirag Enterprise',
+    seoTitle: 'Customized Cotton Tote Bags in Mumbai | Chirag Enterprise',
     seoDescription: 'Reusable cotton tote bags with custom printing: dual colour, regular and fully customised designs for retail, corporate gifting, events and promotions.',
   },
   {
@@ -36,7 +36,7 @@ export const categories = [
       ['Custom printing', 'Add a logo, event name or design for branding and promotions.'],
     ],
     custom: 'Tell us the occasion, the size you have in mind and the handle you prefer. Options vary by style.',
-    seoTitle: 'Promotional & Premium Jute Bags | Chirag Enterprise',
+    seoTitle: 'Custom Printed Jute Bags in Mumbai | Chirag Enterprise',
     seoDescription: 'Custom printed jute bags: promotional, premium, gusset, conference, designer and border styles in natural jute for branding, gifting and events.',
   },
   {
@@ -49,7 +49,7 @@ export const categories = [
       ['Many uses', 'Suited to sports, travel, promotions and gifting.'],
     ],
     custom: 'Add your team, event or brand artwork. Ask us about sizes and colours for the style you choose.',
-    seoTitle: 'Custom Drawstring Bags & Pouches | Chirag Enterprise',
+    seoTitle: 'Custom Drawstring Bags in Mumbai | Chirag Enterprise',
     seoDescription: 'Drawstring bags with custom branding: sport bags, cotton pouches, drawstring totes, round bags and zipper styles for travel, promotions and gifting.',
   },
   {
@@ -62,7 +62,7 @@ export const categories = [
       ['Reusable', 'Useful well beyond the gift or purchase they came with.'],
     ],
     custom: 'Send us the names, artwork or theme you have in mind and the number of pouches you need.',
-    seoTitle: 'Customized Cotton & Jute Pouches | Chirag Enterprise',
+    seoTitle: 'Custom Cotton & Jute Pouches in Mumbai | Chirag Enterprise',
     seoDescription: 'Customized pouches in cotton and jute: personalised name pouches, makeup pouches, jute pouches and cosmetic pouches for gifting and promotions.',
   },
   {
@@ -75,7 +75,7 @@ export const categories = [
       ['Branding space', 'A large surface for a tailor, boutique or fashion label.'],
     ],
     custom: 'Different sizes and colours are offered, with custom branding options. Tell us the garments you need to cover.',
-    seoTitle: 'Custom Suit Covers & Garment Bags | Chirag Enterprise',
+    seoTitle: 'Custom Suit Covers in Mumbai | Chirag Enterprise',
     seoDescription: 'Suit covers with custom branding: side zip, top zip, premium and foldable garment covers in different sizes and colours for tailors and fashion brands.',
   },
 ]

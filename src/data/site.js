@@ -7,6 +7,8 @@ export const site = {
   phoneLink: '+919595144495',
   whatsapp: '919595144495',
   email: 'invisobags@gmail.com',
+  city: 'Mumbai',
+  region: 'Maharashtra',
   founded: 2018,
   founder: 'Darshan Shah',
   // Google Search Console: paste only the code from content="..." in Google's HTML tag
