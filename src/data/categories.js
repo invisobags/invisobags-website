@@ -37,7 +37,7 @@ export const categories = [
     ],
     custom: 'Tell us the occasion, the size you have in mind and the handle you prefer. Options vary by style.',
     seoTitle: 'Custom Printed Jute Bags in Mumbai | Chirag Enterprise',
-    seoDescription: 'Custom printed jute bags: promotional, premium, gusset, conference, designer and border styles in natural jute for branding, gifting and events.',
+    seoDescription: 'Customised jute printed bags with your logo: promotional, premium, gusset, conference, designer and border styles for branding, gifting and events.',
   },
   {
     slug: 'drawstring-bags', name: 'Drawstring Bags', cover: 'cotton-drawstring-pouches',

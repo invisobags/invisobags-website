@@ -112,6 +112,15 @@ export const products = [
 
   /* ---------------- Jute ---------------- */
   {
+    slug: 'customised-jute-printed-bags', category: 'jute-bags', name: 'Customised Jute Printed Bags',
+    short: 'Your logo, message or artwork printed on natural jute.',
+    overview: 'Start with your own design. Send us a logo, a brand message or finished artwork, and we will discuss how to place it on a jute bag, along with the size and handle that suit it.',
+    specs: { material: 'Natural jute', sizesNote: MADE, printing: 'Custom print' },
+    features: ['Printed with your own design', 'Natural, biodegradable jute', 'Reusable, so your brand is seen again'],
+    custom: ['Logo and artwork printing', 'Size', 'Handle style, where available'],
+    uses: ['Retail and shopping', 'Corporate gifting', 'Events and promotions'],
+  },
+  {
     slug: 'promotional-jute-bags', category: 'jute-bags', name: 'Promotional Jute Bags',
     short: 'Jute carry bags printed for campaigns and giveaways.',
     overview: 'A practical giveaway with natural texture. Print a campaign, a logo or an event name on a bag people can reuse.',
