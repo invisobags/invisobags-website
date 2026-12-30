@@ -2,7 +2,7 @@
   FOUNDER PROFILE
   Facts supplied by the company: founded in 2018; 17 years in the packaging business.
   Update the "17 years" wording (here and in src/lib/meta.js) as time passes.
-  Portrait: add  src/assets/site/founder.jpg
+  Portrait: src/assets/site/darshan-shah-founder.webp (and a 560 px copy); replace both files to change it
 */
 export const founder = {
   name: 'Darshan Shah',

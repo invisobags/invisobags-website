@@ -22,7 +22,7 @@ React, Vite and Tailwind CSS. Every page is saved as ready-made HTML, so it load
 | FAQs | src/data/faqs.js |
 | Founder biography | src/data/founder.js (set verified: true once approved) |
 | Logo | src/assets/site/logo.png, plus favicon.png and apple-touch-icon.png in public |
-| Founder portrait | add src/assets/site/founder.jpg |
+| Founder portrait | src/assets/site/darshan-shah-founder.webp and the -560 copy |
 | Product photos | src/assets/products/<product-slug>/<product-slug>-01.webp, -02.webp ... (jpg and png also work) |
 | Buyer questions on category pages | src/data/guides.js |
 | Google Search Console code | googleVerification in src/data/site.js |

@@ -49,6 +49,7 @@ export const pageImages = (path) => {
   if (root === 'products' && prod) return productPhotos(productBySlug[prod]).map((x) => x.src)
   if (root === 'products' && cat) return inCategory(cat).map((p) => productPhotos(p)[0]?.src).filter(Boolean)
   if (root === 'blog' && cat) return [postPhoto(postBySlug[cat]).src]
+  if (path === '/founder') return [sitePhoto('darshan-shah-founder')]
   return path === '/' ? [sitePhoto('custom-jute-and-cotton-bags')] : []
 }
 
@@ -56,7 +57,7 @@ export const pageImages = (path) => {
 export function getJsonLd(path, origin) {
   const abs = (x) => origin + x
   const org = { '@id': abs('/#organization') }, faq = (list) => ({ '@type': 'FAQPage', mainEntity: list.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })
-  const person = { '@type': 'Person', '@id': abs('/founder#person'), name: site.founder, jobTitle: 'Founder', url: abs('/founder'), worksFor: org }
+  const person = { '@type': 'Person', '@id': abs('/founder#person'), name: site.founder, jobTitle: 'Founder', url: abs('/founder'), image: abs(sitePhoto('darshan-shah-founder')), worksFor: org }
   const out = []
   if (path === '/') out.push(
     { '@type': 'Organization', ...org, name: site.name, url: abs('/'), logo: abs('/logo.png'), image: abs('/share.jpg'), email: site.email, telephone: site.phoneLink, description: site.description, foundingDate: String(site.founded), address: { '@type': 'PostalAddress', addressLocality: site.city, addressRegion: site.region, addressCountry: 'IN' }, founder: person,
