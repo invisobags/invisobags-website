@@ -8,7 +8,7 @@ const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL
 const origin = (process.env.SITE_URL || (vercel ? `https://${vercel}` : process.env.VERCEL ? 'https://invisobags-website.vercel.app' : '')).replace(/\/$/, '')
 const assets = readdirSync('dist/assets'), asset = (re) => '/assets/' + assets.find((f) => re.test(f))
 // The heading font is needed at once on every page; the hero photo on the homepage only.
-const font = asset(/^manrope-latin-wght-normal.*woff2$/)
+const font = asset(/^ibm-plex-sans-latin-wght-normal.*woff2$/)
 const tpl = readFileSync('dist/index.html', 'utf8')
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 

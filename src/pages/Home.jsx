@@ -27,6 +27,25 @@ const custom = [
 const pick = (slug, n = 0) => productPhotos(productBySlug[slug])[n]
 const galleryPicks = [['non-woven-sheet-bags', 0], ['dual-colour-cotton-tote-bags', 3], ['personalized-name-pouches', 0], ['non-woven-thermal-delivery-bags', 1], ['non-woven-metallic-bags', 3], ['regular-cotton-tote-bags', 1], ['designer-jute-bags', 0], ['non-woven-sparkle-bags', 1], ['round-drawstring-bags', 0], ['customized-printed-cotton-tote-bags', 0], ['premium-suit-covers', 0], ['non-woven-cake-sweet-bags', 1]]
 
+const Skyline = () => {
+  const towers = [380, 820], deck = 128
+  return (
+    <svg viewBox="0 0 1200 190" preserveAspectRatio="xMidYMax slice" className="mt-12 block h-[150px] w-full sm:h-[190px]" aria-hidden="true">
+      <g fill="none" stroke="#6EAA65" strokeWidth="1.5">
+        {towers.map((x) => [1, 2, 3, 4, 5, 6, 7, 8].map((i) => <path key={x + '-' + i} d={`M${x - i * 25} ${deck}L${x} ${14 + i * 5}L${x + i * 25} ${deck}`} />))}
+      </g>
+      <g fill="none" stroke="#D9C6A3" strokeLinecap="round">
+        {towers.map((x) => <path key={x} strokeWidth="5" d={`M${x} 8V62M${x} 62L${x - 15} 150M${x} 62L${x + 15} 150`} />)}
+        <path strokeWidth="5" d={`M-10 ${deck}H1210`} />
+        <path strokeWidth="2" d="M-10 184H1210" />
+      </g>
+      <g className="train">
+        {[0, 1, 2, 3].map((i) => <g key={i} transform={`translate(${i * 132} 153)`}><path d={i === 3 ? 'M0 0H112Q126 0 128 26H0Z' : 'M0 0H128V26H0Z'} fill="#F8F8F3" /><path d="M0 19H127" stroke="#6EAA65" strokeWidth="4" />{[8, 34, 74, 100].map((w) => <rect key={w} x={w} y="5" width="15" height="9" rx="1.500" fill="#155B38" />)}<rect x="55" y="4" width="13" height="22" fill="#155B38" /></g>)}
+      </g>
+    </svg>
+  )
+}
+
 export default function Home() {
   return (
     <>
@@ -41,6 +60,11 @@ export default function Home() {
         </div>
         <div className="relative min-h-[88vw] sm:min-h-[70vw] lg:min-h-0"><img src={sitePhoto('custom-jute-and-cotton-bags')} srcSet={`${sitePhoto('custom-jute-and-cotton-bags-800')} 800w, ${sitePhoto('custom-jute-and-cotton-bags')} 1700w`} sizes="(min-width: 1024px) 51vw, 100vw" alt="Chirag Enterprise branded jute bag and a printed cotton bag with green handles" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-[35%_60%]" /></div>
       </section>
+
+      <section className="overflow-hidden bg-forest pt-16 text-white md:pt-20"><div className="wrap grid gap-6 lg:grid-cols-[1.5fr_1fr] lg:items-end lg:gap-16">
+        <h2 className="h-page"><span className="block">We are not just fast... </span><span className="block text-beige">We are Mumbai city fast.</span></h2>
+        <p className="max-w-md text-lg text-white/85">This city never stands still, and neither do we. From your first message to the finished bags, we answer quickly, keep decisions simple and keep your order moving.</p>
+      </div><Skyline /></section>
 
       <section className="band"><div className="wrap grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
         <img src={pick('non-woven-sheet-bags').src} srcSet={`${pick('non-woven-sheet-bags').small} 480w, ${pick('non-woven-sheet-bags').src} 1000w`} sizes="(min-width: 1024px) 560px, 92vw" alt="Floral printed sheet bag made for a jeweller" loading="lazy" className="aspect-[5/4] w-full rounded-3xl object-cover object-[50%_72%]" />

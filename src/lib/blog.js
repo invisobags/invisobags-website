@@ -13,6 +13,7 @@ export const postsFor = (category) => posts.filter((p) => p.category === categor
 export const bodies = {}
 if (typeof document !== 'undefined') { const el = document.getElementById('article'); if (el) bodies[el.dataset.slug] = el.innerHTML }
 export async function loadBody(slug) {
+  if (import.meta.env.MODE === 'embed') return (await import('virtual:post-bodies')).default[slug]
   if (!bodies[slug]) { const r = await fetch(`/blog-data/${slug}.json`); if (!r.ok) throw new Error('not found'); bodies[slug] = (await r.json()).html }
   return bodies[slug]
 }
