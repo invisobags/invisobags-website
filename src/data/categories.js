@@ -2,16 +2,16 @@
 export const categories = [
   {
     slug: 'non-woven-bags', name: 'Non-Woven Bags', cover: 'standard-non-woven-bags',
-    short: 'Printed and multicolor carry bags, metallic and sparkle finishes, cake bags and thermal (cooler) bags.',
+    short: 'Printed and multicolor carry bags, jewellery bags, metallic and sparkle finishes, cake bags and thermal (cooler) bags.',
     intro: 'Our widest range. Non-woven bags suit everyday retail as well as specialised jobs: carrying a cake level, keeping a delivery warm, or giving a festive gift a metallic finish.',
     benefits: [
-      ['Seven distinct styles', 'From standard carry bags to thermal delivery bags, chosen by what they need to carry.'],
+      ['Eight distinct styles', 'From standard carry bags to thermal delivery bags, chosen by what they need to carry.'],
       ['Made for printing', 'Standard bags take screen, offset and flexo printing.'],
       ['Reusable', 'Bags your customers can keep using, with your brand on them.'],
     ],
     custom: 'Choose the size, colour and print. Minimum order quantities are listed on each product where they apply.',
     seoTitle: 'Non-Woven Bag Supplier in Mumbai | Chirag Enterprise',
-    seoDescription: 'Custom printed non-woven bags in 60–120 GSM: standard, multicolor, metallic, sparkle, cake and sweet bags, sheet bags and thermal delivery bags. Enquire for a quote.',
+    seoDescription: 'Custom printed non-woven bags in 60–120 GSM: standard, multicolor, jewellery, metallic, sparkle, cake and sweet bags, sheet and thermal delivery bags. Enquire now.',
   },
   {
     slug: 'cotton-tote-bags', name: 'Cotton Tote Bags', cover: 'dual-colour-cotton-tote-bags',

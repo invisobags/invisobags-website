@@ -35,6 +35,16 @@ export const products = [
     uses: ['Retail and shopping', 'Jewellery and lifestyle brands', 'Fashion and apparel', 'Events and promotions'],
   },
   {
+    slug: 'jewellery-bags', category: 'non-woven-bags', name: 'Jewellery Bags',
+    seoTitle: 'Jewellery Bags with Shop Name Printing | Chirag Enterprise',
+    short: 'Zip-top non-woven bags for jewellers, printed with your shop name.',
+    overview: 'Made for jewellery shops that want customers to carry their name home. These non-woven bags close with a zip and have a clear front panel, with your shop name, address and phone numbers in the design. The photos show bags made for jewellers in Mumbai.',
+    specs: { material: `${NW} with clear front panel`, colours: 'Pink, orange and cream shown. Ask us for other colours', printing: 'Custom print' },
+    features: ['Zip closure at the top', 'Clear front panel, with a zip pocket on some designs', 'Mesh handles', 'Bound edges, in a matching or contrast colour'],
+    custom: ['Shop name, logo and contact details', 'Bag and border colour', 'Shape, with straight or rounded corners'],
+    uses: ['Jewellery and lifestyle brands', 'Retail and shopping'],
+  },
+  {
     slug: 'non-woven-metallic-bags', category: 'non-woven-bags', name: 'Non-Woven Metallic Bags', featured: true,
     short: 'A metallic finish for gifting, festive packaging and premium retail.',
     overview: 'The metallic surface gives a non-woven bag more presence on a counter or in a gift stack. Five sizes run from a compact 9 × 9 inch bag to a 17 × 14 inch carrier.',
@@ -327,5 +337,5 @@ export const orderGuide = [
   ['Cotton tote', '14×16, other sizes made to order', 'Ask us'],
   ['Dual colour cotton tote', '13×15 (±0.5)', 'Ask us'],
   ['Standard non-woven, 60 to 120 GSM', 'Made to order', 'Ask us'],
-  ['Multicolor, sheet, jute, drawstring, pouches, suit covers', 'Made to order', 'Ask us'],
+  ['Multicolor, jewellery, sheet, jute, drawstring, pouches, suit covers', 'Made to order', 'Ask us'],
 ]
