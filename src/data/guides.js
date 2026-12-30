@@ -2,7 +2,7 @@
 export const guides = {
   'non-woven-bags': [
     ['Which GSM should I choose for non-woven bags?', 'Our standard non-woven bags are made between 60 and 120 GSM. A higher GSM means a heavier fabric, so tell us what the bag will carry and we will suggest a weight. Cake and sweet bags are 80 GSM.'],
-    ['What is the minimum order for printed non-woven bags?', 'Metallic, sparkle and thermal delivery bags start at 2,000 pieces per size and colour. Cake and sweet bags start at 5,000 pieces per size. For standard and sheet bags, ask us for the current minimum.'],
+    ['What is the minimum order for printed non-woven bags?', 'Metallic, sparkle and thermal delivery bags start at 2,000 pieces per size and colour. Cake and sweet bags start at 5,000 pieces per size. For standard, multicolor and sheet bags, ask us for the current minimum.'],
     ['Which non-woven bag suits food delivery or a bakery?', 'Thermal delivery bags are insulated and come in four sizes. For cakes and sweets, choose the wide-gusset cake bag, which keeps a box level.'],
   ],
   'cotton-tote-bags': [

@@ -36,7 +36,7 @@ export function About() {
 }
 
 const by = (...s) => (p) => s.includes(p.slug), cat = (c) => (p) => p.category === c
-const filters = [['All', () => true], ['Non-woven bags', by('standard-non-woven-bags', 'non-woven-sheet-bags', 'non-woven-sparkle-bags')], ['Metallic bags', by('non-woven-metallic-bags')], ['Cake bags', by('non-woven-cake-sweet-bags')], ['Thermal delivery bags', by('non-woven-thermal-delivery-bags')], ['Cotton totes', cat('cotton-tote-bags')], ['Jute bags', cat('jute-bags')], ['Drawstring bags', cat('drawstring-bags')], ['Pouches', cat('cotton-jute-pouches')], ['Suit covers', cat('suit-covers')]]
+const filters = [['All', () => true], ['Non-woven bags', by('standard-non-woven-bags', 'non-woven-sheet-bags', 'non-woven-sparkle-bags')], ['Multicolor bags', by('multicolor-non-woven-bags')], ['Metallic bags', by('non-woven-metallic-bags')], ['Cake bags', by('non-woven-cake-sweet-bags')], ['Thermal delivery bags', by('non-woven-thermal-delivery-bags')], ['Cotton totes', cat('cotton-tote-bags')], ['Jute bags', cat('jute-bags')], ['Drawstring bags', cat('drawstring-bags')], ['Pouches', cat('cotton-jute-pouches')], ['Suit covers', cat('suit-covers')]]
 // Mix products so the "All" view shows the whole range from the start.
 const all = (() => { const sets = products.map(productPhotos), out = []; for (let i = 0; sets.some((s) => s[i]); i++) sets.forEach((s) => s[i] && out.push(s[i])); return out })()
 

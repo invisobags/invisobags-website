@@ -8,7 +8,7 @@ import { productPhotos, sitePhoto } from './photos.js'
 
 const pages = {
   '/': ['Custom Jute, Cotton & Non-Woven Bags, Mumbai | Chirag Enterprise', 'Customised non-woven, cotton and jute bags, pouches and suit covers from Mumbai. Pan-India delivery and export orders for retail, gifting, events and brands.'],
-  '/products': ['Our Products: Custom Printed Bags | Chirag Enterprise', 'Browse 28 styles across non-woven bags, cotton totes, jute bags, drawstring bags, pouches and suit covers. Filter by category and enquire on WhatsApp.'],
+  '/products': ['Our Products: Custom Printed Bags | Chirag Enterprise', `Browse ${products.length} styles across non-woven bags, cotton totes, jute bags, drawstring bags, pouches and suit covers. Filter by category and enquire on WhatsApp.`],
   '/about': ['About Our Custom Bag Company in Mumbai | Chirag Enterprise', 'Chirag Enterprise in Mumbai specialises in eco-friendly bags and customised packaging in non-woven, cotton and jute. Founded in 2018 by Darshan Shah.'],
   '/founder': ['Darshan Shah, Founder | Chirag Enterprise', 'Darshan Shah founded Chirag Enterprise in 2018 and has 17 years in the packaging business. Read about his approach to customised bags and packaging.'],
   '/gallery': ['Bag Photo Gallery: Jute, Cotton, Non-Woven | Chirag Enterprise', 'See the Chirag Enterprise range: non-woven, metallic, cake and thermal bags, cotton totes, jute bags, drawstring bags, pouches and suit covers.'],

@@ -26,6 +26,15 @@ export const products = [
     uses: ['Retail and shopping', 'Events and promotions', 'Fashion and apparel'],
   },
   {
+    slug: 'multicolor-non-woven-bags', category: 'non-woven-bags', name: 'Multicolor Non-Woven Bags',
+    short: 'Photos, colours and your full message, printed across the bag.',
+    overview: 'Multicolor printing puts your whole story on the bag: product photographs, logos, colour backgrounds and contact details in one design. The photos here show bags printed for home decor, bridal wear, electrical goods, jewellery, mobile phones, farm supplies and festive greetings.',
+    specs: { material: NW, printing: 'Multicolor' },
+    features: ['Photographs and colour blends in one design', 'Shown with text in English, Marathi and Tamil', 'Printed side panels on selected designs', 'Handles in colours that suit the artwork'],
+    custom: ['Artwork and photographs', 'Logo and contact details', 'Bag and handle colour'],
+    uses: ['Retail and shopping', 'Jewellery and lifestyle brands', 'Fashion and apparel', 'Events and promotions'],
+  },
+  {
     slug: 'non-woven-metallic-bags', category: 'non-woven-bags', name: 'Non-Woven Metallic Bags', featured: true,
     short: 'A metallic finish for gifting, festive packaging and premium retail.',
     overview: 'The metallic surface gives a non-woven bag more presence on a counter or in a gift stack. Five sizes run from a compact 9 × 9 inch bag to a 17 × 14 inch carrier.',
@@ -308,5 +317,5 @@ export const orderGuide = [
   ['Cotton tote', '14×16, other sizes made to order', 'Ask us'],
   ['Dual colour cotton tote', '13×15 (±0.5)', 'Ask us'],
   ['Standard non-woven, 60 to 120 GSM', 'Made to order', 'Ask us'],
-  ['Sheet, jute, drawstring, pouches, suit covers', 'Made to order', 'Ask us'],
+  ['Multicolor, sheet, jute, drawstring, pouches, suit covers', 'Made to order', 'Ask us'],
 ]
