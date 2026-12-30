@@ -35,7 +35,7 @@ export function getMeta(path) {
     const uses = `For ${product.uses.slice(0, 2).join(', ').toLowerCase()}.`
     return {
       product,
-      title: fit([`${custom}${n} with Logo Printing | Chirag Enterprise`, `${custom}${n} | Chirag Enterprise`, `${n} | Chirag Enterprise`], 65),
+      title: product.seoTitle || fit([`${custom}${n} with Logo Printing | Chirag Enterprise`, `${custom}${n} | Chirag Enterprise`, `${n} | Chirag Enterprise`], 65),
       description: fit([`${product.short} ${facts} ${uses} Custom branding, enquire on WhatsApp.`, `${product.short} ${facts} Custom branding, enquire on WhatsApp.`, `${product.short} ${facts} Custom branding.`, `${product.short} ${facts}`].map((x) => x.replace(/\s+/g, ' ').trim()), 158),
     }
   }

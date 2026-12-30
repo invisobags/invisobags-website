@@ -2,7 +2,7 @@
 export const categories = [
   {
     slug: 'non-woven-bags', name: 'Non-Woven Bags', cover: 'standard-non-woven-bags',
-    short: 'Printed and multicolor carry bags, metallic and sparkle finishes, cake bags and thermal delivery bags.',
+    short: 'Printed and multicolor carry bags, metallic and sparkle finishes, cake bags and thermal (cooler) bags.',
     intro: 'Our widest range. Non-woven bags suit everyday retail as well as specialised jobs: carrying a cake level, keeping a delivery warm, or giving a festive gift a metallic finish.',
     benefits: [
       ['Seven distinct styles', 'From standard carry bags to thermal delivery bags, chosen by what they need to carry.'],
