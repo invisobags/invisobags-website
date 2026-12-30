@@ -67,7 +67,7 @@ export default function Home() {
       </div><Skyline /></section>
 
       <section className="band"><div className="wrap grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
-        <img src={sitePhoto('printed-bag-range')} srcSet={`${sitePhoto('printed-bag-range-800')} 800w, ${sitePhoto('printed-bag-range')} 1458w`} sizes="(min-width: 1024px) 560px, 92vw" width="1458" height="1400" alt="Three shelves of printed jute, cotton and coloured bags in different sizes and handle styles" loading="lazy" className="h-auto w-full rounded-3xl bg-white shadow-soft" />
+        <img src={sitePhoto('printed-bag-range')} srcSet={`${sitePhoto('printed-bag-range-800')} 800w, ${sitePhoto('printed-bag-range')} 1600w`} sizes="(min-width: 1024px) 560px, 92vw" width="1600" height="1568" alt="Three shelves of bags by Chirag Enterprise: printed jute bags, multicolor non-woven bags, jewellery bags and cooler bags" loading="lazy" className="h-auto w-full rounded-3xl bg-white shadow-soft" />
         <div><h2 className="h-section">Your Partner in Smarter Packaging Solutions</h2>
           <p className="lead mt-6">At Chirag Enterprise, we offer a diverse range of bags and packaging solutions designed for businesses, retailers, gifting and everyday applications. From customized non-woven and cotton bags to premium jute bags and specialized packaging, our focus is on delivering products that combine functionality, presentation and brand visibility.</p>
           <Link to="/about" className="btn btn-outline mt-8">About Us</Link></div>
