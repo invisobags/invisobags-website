@@ -10,7 +10,7 @@ import NotFound from './NotFound.jsx'
 
 export const PostCard = ({ p, level: H = 'h2' }) => (
   <article className="group">
-    <Link to={`/blog/${p.slug}`} tabIndex={-1} aria-hidden="true" className="zoom block aspect-[4/3] overflow-hidden rounded-2xl bg-white"><Photo photo={postPhoto(p)} className="h-full w-full object-cover" /></Link>
+    <Link to={`/blog/${p.slug}`} tabIndex={-1} aria-hidden="true" className="zoom block aspect-square overflow-hidden rounded-2xl bg-white"><Photo photo={postPhoto(p)} className="h-full w-full object-cover" /></Link>
     <p className="mt-5 text-base text-ink-soft"><time dateTime={p.date}>{postDate(p.date)}</time></p>
     <H className="mt-1 text-xl leading-snug"><Link to={`/blog/${p.slug}`} className="hover:text-forest">{p.title}</Link></H>
     <p className="mt-2 text-base text-ink-soft">{p.description}</p>
@@ -47,7 +47,7 @@ function Article({ p }) {
         <header className="mt-8 max-w-4xl"><h1 className="h-page">{p.title}</h1><p className="mt-5 text-ink-soft">By Inviso Bags and Packaging, <time dateTime={p.date}>{postDate(p.date)}</time>. {p.minutes} minute read</p></header>
         <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-16">
           <div>
-            <div className="aspect-[16/10] overflow-hidden rounded-3xl bg-white"><Photo photo={postPhoto(p)} eager sizes="(min-width: 1024px) 800px, 92vw" className="h-full w-full object-cover" /></div>
+            <div className="aspect-square max-w-[600px] overflow-hidden rounded-3xl bg-white"><Photo photo={postPhoto(p)} eager sizes="(min-width: 700px) 600px, 92vw" className="h-full w-full object-cover" /></div>
             <div id="article" data-slug={p.slug} onClick={click} className="prose mt-10" dangerouslySetInnerHTML={{ __html: html }} suppressHydrationWarning />
             {failed && <p className="mt-6">This article could not be loaded. <a href={`/blog/${p.slug}`} className="link">Try again</a></p>}
           </div>

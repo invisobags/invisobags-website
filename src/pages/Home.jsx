@@ -49,7 +49,7 @@ const Skyline = () => {
 export default function Home() {
   return (
     <>
-      <section className="grid bg-white lg:min-h-[min(calc(100svh-76px),800px)] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.02fr)]">
+      <section className="grid bg-white lg:grid-cols-[minmax(0,1fr)_minmax(0,1.02fr)]">
         <div className="flex items-center px-[clamp(1.25rem,4vw,3rem)] py-12 lg:py-14 lg:pl-[max(3rem,calc((100vw-1280px)/2+3rem))]">
           <div className="rise max-w-xl">
             <h1 className="h-display">Packaging That Carries Your Brand.</h1>
@@ -58,7 +58,7 @@ export default function Home() {
             <ul className="mt-10 grid gap-x-6 gap-y-3 border-t border-line pt-6 text-[.975rem] leading-snug font-semibold sm:grid-cols-3"><li>Sustainable Packaging Solutions</li><li>Custom Branding & Printing</li><li>Quality-Focused Products</li></ul>
           </div>
         </div>
-        <div className="relative min-h-[88vw] sm:min-h-[70vw] lg:min-h-0"><img src={sitePhoto('custom-jute-and-cotton-bags')} srcSet={`${sitePhoto('custom-jute-and-cotton-bags-800')} 800w, ${sitePhoto('custom-jute-and-cotton-bags')} 1700w`} sizes="(min-width: 1024px) 51vw, 100vw" alt="Inviso Bags and Packaging branded jute bag and a printed cotton bag with green handles" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-[35%_60%]" /></div>
+        <div className="self-end"><img src={sitePhoto('custom-jute-and-cotton-bags')} srcSet={`${sitePhoto('custom-jute-and-cotton-bags-800')} 800w, ${sitePhoto('custom-jute-and-cotton-bags')} 1700w`} sizes="(min-width: 1024px) 51vw, 100vw" alt="Inviso Bags and Packaging branded jute bag and a printed cotton bag with green handles" fetchPriority="high" width="1700" height="1641" className="block h-auto w-full" /></div>
       </section>
 
       <section className="overflow-hidden bg-forest pt-16 text-white md:pt-20"><div className="wrap grid gap-6 lg:grid-cols-[1.5fr_1fr] lg:items-end lg:gap-16">
