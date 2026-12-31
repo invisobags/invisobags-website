@@ -7,15 +7,15 @@ import { postBySlug, postPhoto, posts } from './blog.js'
 import { productPhotos, sitePhoto } from './photos.js'
 
 const pages = {
-  '/': ['Custom Jute, Cotton & Non-Woven Bags, Mumbai | Chirag Enterprise', 'Customised non-woven, cotton and jute bags, pouches and suit covers from Mumbai. Pan-India delivery and export orders for retail, gifting, events and brands.'],
-  '/products': ['Our Products: Custom Printed Bags | Chirag Enterprise', `Browse ${products.length} styles across non-woven bags, cotton totes, jute bags, drawstring bags, pouches and suit covers. Filter by category and enquire on WhatsApp.`],
-  '/about': ['About Our Custom Bag Company in Mumbai | Chirag Enterprise', 'Chirag Enterprise in Mumbai specialises in eco-friendly bags and customised packaging in non-woven, cotton and jute. Founded in 2018 by Darshan Shah.'],
-  '/founder': ['Darshan Shah, Founder | Chirag Enterprise', 'Darshan Shah founded Chirag Enterprise in 2018 and has 17 years in the packaging business. Read about his approach to customised bags and packaging.'],
-  '/gallery': ['Bag Photo Gallery: Jute, Cotton, Non-Woven | Chirag Enterprise', 'See the Chirag Enterprise range: non-woven, metallic, cake and thermal bags, cotton totes, jute bags, drawstring bags, pouches and suit covers.'],
-  '/contact': ['Get a Custom Bag Quote in Mumbai | Chirag Enterprise', 'Get a quote for customised bags and packaging from Mumbai, with pan-India delivery and export orders. Call or WhatsApp +91 95951 44495.'],
-  '/blog': ['Bag & Packaging Guides for Businesses | Chirag Enterprise', 'Guides for businesses buying customised bags: fabric weights, sizes, printing methods, gifting, food delivery and ordering, from Chirag Enterprise in Mumbai.'],
-  '/sitemap': ['Sitemap | Chirag Enterprise', 'All pages on the Chirag Enterprise website: every bag category and product, plus company, gallery, FAQ and contact pages.'],
-  '/faq': ['Custom Bag FAQs: Printing, Sizes, MOQ | Chirag Enterprise', 'Answers on logo printing, sizes, minimum order quantities, pan-India delivery, export orders and quotations for customised bags from Chirag Enterprise.'],
+  '/': ['Custom Jute, Cotton & Non-Woven Bags, Mumbai | Inviso Bags', 'Customised non-woven, cotton and jute bags, pouches and suit covers from Inviso Bags and Packaging, Mumbai. Pan-India delivery and export orders.'],
+  '/products': ['Our Products: Custom Printed Bags | Inviso Bags', `Browse ${products.length} styles across non-woven bags, cotton totes, jute bags, drawstring bags, pouches and suit covers. Filter by category and enquire on WhatsApp.`],
+  '/about': ['About Us: Bag Company in Mumbai | Inviso Bags and Packaging', 'Inviso Bags and Packaging in Mumbai specialises in eco-friendly bags and customised packaging in non-woven, cotton and jute. Founded in 2018 by Darshan Shah.'],
+  '/founder': ['Darshan Shah, Founder | Inviso Bags and Packaging', 'Darshan Shah is the founder of Inviso Bags and Packaging, with 17 years in the packaging business. Read about his approach to customised bags and packaging.'],
+  '/gallery': ['Bag Photo Gallery: Jute, Cotton, Non-Woven | Inviso Bags', 'See the Inviso Bags and Packaging range: non-woven, metallic, cake and thermal bags, cotton totes, jute bags, drawstring bags, pouches and suit covers.'],
+  '/contact': ['Get a Custom Bag Quote in Mumbai | Inviso Bags', 'Get a quote for customised bags and packaging from Mumbai, with pan-India delivery and export orders. Call or WhatsApp +91 95951 44495.'],
+  '/blog': ['Bag & Packaging Guides for Businesses | Inviso Bags', 'Guides for businesses buying customised bags: fabric weights, sizes, printing methods, gifting, food delivery and ordering, from Inviso Bags and Packaging in Mumbai.'],
+  '/sitemap': ['Sitemap | Inviso Bags and Packaging', 'All pages on the Inviso Bags and Packaging website: every bag category and product, plus company, gallery, FAQ and contact pages.'],
+  '/faq': ['Custom Bag FAQs: Printing, Sizes, MOQ | Inviso Bags', 'Answers on logo printing, sizes, minimum order quantities, pan-India delivery, export orders and quotations for customised bags from Inviso Bags and Packaging.'],
 }
 
 export const allPaths = [...Object.keys(pages), ...categories.map((c) => `/products/${c.slug}`), ...products.map(productPath), ...posts.map((p) => `/blog/${p.slug}`)]
@@ -24,7 +24,7 @@ export function getMeta(path) {
   const p = path.length > 1 ? path.replace(/\/$/, '') : path
   if (pages[p]) return { title: pages[p][0], description: pages[p][1] }
   const post = p.startsWith('/blog/') && postBySlug[p.slice(6)]
-  if (post) return { title: `${post.title}${post.title.length <= 46 ? ' | Chirag Enterprise' : ''}`, description: post.description, post }
+  if (post) return { title: `${post.title}${post.title.length <= 50 ? ' | Inviso Bags' : ''}`, description: post.description, post }
   const [, , cat, prod] = p.split('/')
   const product = prod && productBySlug[prod]
   if (p.startsWith('/products/') && product?.category === cat) {
@@ -35,12 +35,12 @@ export function getMeta(path) {
     const uses = `For ${product.uses.slice(0, 2).join(', ').toLowerCase()}.`
     return {
       product,
-      title: product.seoTitle || fit([`${custom}${n} with Logo Printing | Chirag Enterprise`, `${custom}${n} | Chirag Enterprise`, `${n} | Chirag Enterprise`], 65),
+      title: product.seoTitle || fit([`${custom}${n} with Logo Printing | Inviso Bags`, `${custom}${n} | Inviso Bags`, `${n} | Inviso Bags`], 65),
       description: fit([`${product.short} ${facts} ${uses} Custom branding, enquire on WhatsApp.`, `${product.short} ${facts} Custom branding, enquire on WhatsApp.`, `${product.short} ${facts} Custom branding.`, `${product.short} ${facts}`].map((x) => x.replace(/\s+/g, ' ').trim()), 158),
     }
   }
   if (p.startsWith('/products/') && !prod && categoryBySlug[cat]) return { title: categoryBySlug[cat].seoTitle, description: categoryBySlug[cat].seoDescription }
-  return { title: 'Page not found | Chirag Enterprise', description: 'This page could not be found.', missing: true }
+  return { title: 'Page not found | Inviso Bags', description: 'This page could not be found.', missing: true }
 }
 
 // Photos on each page, for the image sitemap
@@ -60,9 +60,9 @@ export function getJsonLd(path, origin) {
   const person = { '@type': 'Person', '@id': abs('/founder#person'), name: site.founder, jobTitle: 'Founder', url: abs('/founder'), image: abs(sitePhoto('darshan-shah-founder')), worksFor: org }
   const out = []
   if (path === '/') out.push(
-    { '@type': 'Organization', ...org, name: site.name, url: abs('/'), logo: abs('/logo.png'), image: abs('/share.jpg'), email: site.email, telephone: site.phoneLink, description: site.description, foundingDate: String(site.founded), address: { '@type': 'PostalAddress', addressLocality: site.city, addressRegion: site.region, addressCountry: 'IN' }, founder: person,
+    { '@type': 'Organization', ...org, name: site.name, alternateName: 'Inviso Bags', url: abs('/'), logo: abs('/logo.png'), image: abs('/share.jpg'), email: site.email, telephone: site.phoneLink, description: site.description, foundingDate: String(site.founded), address: { '@type': 'PostalAddress', addressLocality: site.city, addressRegion: site.region, addressCountry: 'IN' }, founder: person,
       knowsAbout: categories.map((c) => c.name), contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: site.phoneLink, email: site.email, areaServed: { '@type': 'Country', name: 'India' } } },
-    { '@type': 'WebSite', name: site.name, url: abs('/'), inLanguage: 'en-IN', publisher: org })
+    { '@type': 'WebSite', name: site.name, alternateName: 'Inviso Bags', url: abs('/'), inLanguage: 'en-IN', publisher: org })
   if (path === '/founder') out.push({ '@type': 'ProfilePage', mainEntity: person })
   if (path === '/about') out.push({ '@type': 'AboutPage', url: abs(path), about: org })
   if (path === '/contact') out.push({ '@type': 'ContactPage', url: abs(path), about: org })

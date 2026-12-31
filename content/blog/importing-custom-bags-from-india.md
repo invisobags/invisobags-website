@@ -48,4 +48,4 @@ Bags are light but bulky, so freight is often charged on volume. Ask how many fi
 
 ## About us
 
-Chirag Enterprise is based in Mumbai. We have exported to Dubai, Sri Lanka, the Maldives, Seychelles, Australia, the United States, Canada and many countries in Africa. Tell us which product you need and your destination country through the [contact page](/contact), or browse the [full range](/products).
+Inviso Bags and Packaging is based in Mumbai. We have exported to Dubai, Sri Lanka, the Maldives, Seychelles, Australia, the United States, Canada and many countries in Africa. Tell us which product you need and your destination country through the [contact page](/contact), or browse the [full range](/products).

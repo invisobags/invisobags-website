@@ -45,7 +45,7 @@ function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-ivory">
       <div className="wrap flex h-[76px] items-center justify-between gap-6">
-        <Link to="/" aria-label="Chirag Enterprise, home"><Logo /></Link>
+        <Link to="/" aria-label="Inviso Bags and Packaging, home"><Logo /></Link>
         <nav aria-label="Main" className="hidden xl:block">
           <ul className="flex items-center gap-6">
             {nav.map(([label, to]) => to === '/products' ? <ProductsMenu key={to} /> : <li key={to}><NavLink to={to} end={to === '/'} className={navCls}>{label}</NavLink></li>)}

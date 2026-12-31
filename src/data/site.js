@@ -1,6 +1,6 @@
 // Company details used across the whole website. Edit here once.
 export const site = {
-  name: 'Chirag Enterprise',
+  name: 'Inviso Bags and Packaging',
   tagline: 'Eco-friendly bags & packaging',
   contactPerson: 'Darshan Shah',
   phoneDisplay: '+91 95951 44495',

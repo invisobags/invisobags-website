@@ -44,7 +44,7 @@ function Article({ p }) {
     <>
       <div className="wrap pt-8 pb-20 md:pt-12">
         <Crumbs trail={[['Home', '/'], ['Blog', '/blog'], [p.title]]} />
-        <header className="mt-8 max-w-4xl"><h1 className="h-page">{p.title}</h1><p className="mt-5 text-ink-soft">By Chirag Enterprise, <time dateTime={p.date}>{postDate(p.date)}</time>. {p.minutes} minute read</p></header>
+        <header className="mt-8 max-w-4xl"><h1 className="h-page">{p.title}</h1><p className="mt-5 text-ink-soft">By Inviso Bags and Packaging, <time dateTime={p.date}>{postDate(p.date)}</time>. {p.minutes} minute read</p></header>
         <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-16">
           <div>
             <div className="aspect-[16/10] overflow-hidden rounded-3xl bg-white"><Photo photo={postPhoto(p)} eager sizes="(min-width: 1024px) 800px, 92vw" className="h-full w-full object-cover" /></div>
@@ -52,7 +52,7 @@ function Article({ p }) {
             {failed && <p className="mt-6">This article could not be loaded. <a href={`/blog/${p.slug}`} className="link">Try again</a></p>}
           </div>
           <aside><div className="rounded-3xl bg-sand p-7 lg:sticky lg:top-28"><h2 className="text-xl">Need bags for your business?</h2><p className="mt-3 text-base">Tell us what the bag will carry and we will suggest a style.</p>
-            <External href={waLink(`Hello Chirag Enterprise, I read your article "${p.title}" and would like to enquire about bags.`)} className="btn btn-primary btn-sm mt-5"><WhatsAppIcon size={18} /> Ask on WhatsApp</External>
+            <External href={waLink(`Hello Inviso Bags and Packaging, I read your article "${p.title}" and would like to enquire about bags.`)} className="btn btn-primary btn-sm mt-5"><WhatsAppIcon size={18} /> Ask on WhatsApp</External>
             {c && <p className="mt-5"><Link to={`/products/${c.slug}`} className="link">See {c.name}</Link></p>}</div></aside>
         </div>
       </div>

@@ -36,7 +36,7 @@ export const products = [
   },
   {
     slug: 'jewellery-bags', category: 'non-woven-bags', name: 'Jewellery Bags',
-    seoTitle: 'Jewellery Bags with Shop Name Printing | Chirag Enterprise',
+    seoTitle: 'Jewellery Bags with Shop Name Printing | Inviso Bags',
     short: 'Zip-top non-woven bags for jewellers, printed with your shop name.',
     overview: 'Made for jewellery shops that want customers to carry their name home. These non-woven bags close with a zip and have a clear front panel, with your shop name, address and phone numbers in the design. The photos show bags made for jewellers in Mumbai.',
     specs: { material: `${NW} with clear front panel`, colours: 'Pink, orange and cream shown. Ask us for other colours', printing: 'Custom print' },
@@ -82,7 +82,7 @@ export const products = [
   },
   {
     slug: 'non-woven-thermal-delivery-bags', category: 'non-woven-bags', name: 'Non-Woven Thermal Delivery Bags', featured: true,
-    seoTitle: 'Thermal & Cooler Bags with Logo Printing | Chirag Enterprise',
+    seoTitle: 'Thermal & Cooler Bags with Logo Printing | Inviso Bags',
     short: 'Also called cooler bags. Designed for food delivery and temperature retention, in four sizes.',
     overview: 'Thermal bags, also known as cooler bags, are made for orders that need to arrive the way they left the kitchen. Four sizes cover single meals through to larger orders.',
     specs: { material: NW, sizes: [[4.5, 9, 4], [7.5, 9, 4], [9, 10, 6], [10, 12, 7.5]], colours: 'White, pink, sky blue, black, green and lilac shown. Ask us for other colours', moq: '2,000 pieces per size and colour' },

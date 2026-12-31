@@ -1,4 +1,4 @@
-# Chirag Enterprise website
+# Inviso Bags and Packaging website
 
 React, Vite and Tailwind CSS. Every page is saved as ready-made HTML, so it loads fast and search engines can read it.
 

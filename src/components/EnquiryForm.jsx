@@ -18,7 +18,7 @@ export function validate(v) {
   if (v.message.trim().length < 5) e.message = 'Tell us a little about what you need.'
   return e
 }
-export const enquiryText = (v) => ['New enquiry for Chirag Enterprise', '', ...Object.keys(labels).filter((k) => v[k].trim()).map((k) => `${labels[k]}: ${v[k].trim()}`)].join('\n')
+export const enquiryText = (v) => ['New enquiry for Inviso Bags and Packaging', '', ...Object.keys(labels).filter((k) => v[k].trim()).map((k) => `${labels[k]}: ${v[k].trim()}`)].join('\n')
 
 function Field({ id, label, optional, error, children }) {
   return (

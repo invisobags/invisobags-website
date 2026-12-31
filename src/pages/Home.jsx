@@ -58,7 +58,7 @@ export default function Home() {
             <ul className="mt-10 grid gap-x-6 gap-y-3 border-t border-line pt-6 text-[.975rem] leading-snug font-semibold sm:grid-cols-3"><li>Sustainable Packaging Solutions</li><li>Custom Branding & Printing</li><li>Quality-Focused Products</li></ul>
           </div>
         </div>
-        <div className="relative min-h-[88vw] sm:min-h-[70vw] lg:min-h-0"><img src={sitePhoto('custom-jute-and-cotton-bags')} srcSet={`${sitePhoto('custom-jute-and-cotton-bags-800')} 800w, ${sitePhoto('custom-jute-and-cotton-bags')} 1700w`} sizes="(min-width: 1024px) 51vw, 100vw" alt="Chirag Enterprise branded jute bag and a printed cotton bag with green handles" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-[35%_60%]" /></div>
+        <div className="relative min-h-[88vw] sm:min-h-[70vw] lg:min-h-0"><img src={sitePhoto('custom-jute-and-cotton-bags')} srcSet={`${sitePhoto('custom-jute-and-cotton-bags-800')} 800w, ${sitePhoto('custom-jute-and-cotton-bags')} 1700w`} sizes="(min-width: 1024px) 51vw, 100vw" alt="Inviso Bags and Packaging branded jute bag and a printed cotton bag with green handles" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover object-[35%_60%]" /></div>
       </section>
 
       <section className="overflow-hidden bg-forest pt-16 text-white md:pt-20"><div className="wrap grid gap-6 lg:grid-cols-[1.5fr_1fr] lg:items-end lg:gap-16">
@@ -67,9 +67,9 @@ export default function Home() {
       </div><Skyline /></section>
 
       <section className="band"><div className="wrap grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
-        <img src={sitePhoto('printed-bag-range')} srcSet={`${sitePhoto('printed-bag-range-800')} 800w, ${sitePhoto('printed-bag-range')} 1600w`} sizes="(min-width: 1024px) 560px, 92vw" width="1600" height="1568" alt="Three shelves of bags by Chirag Enterprise: printed jute bags, multicolor non-woven bags, jewellery bags and cooler bags" loading="lazy" className="h-auto w-full rounded-3xl bg-white shadow-soft" />
+        <img src={sitePhoto('printed-bag-range')} srcSet={`${sitePhoto('printed-bag-range-800')} 800w, ${sitePhoto('printed-bag-range')} 1600w`} sizes="(min-width: 1024px) 560px, 92vw" width="1600" height="1568" alt="Three shelves of bags by Inviso Bags and Packaging: printed jute bags, multicolor non-woven bags, jewellery bags and cooler bags" loading="lazy" className="h-auto w-full rounded-3xl bg-white shadow-soft" />
         <div><h2 className="h-section">Your Partner in Smarter Packaging Solutions</h2>
-          <p className="lead mt-6">At Chirag Enterprise, we offer a diverse range of bags and packaging solutions designed for businesses, retailers, gifting and everyday applications. From customized non-woven and cotton bags to premium jute bags and specialized packaging, our focus is on delivering products that combine functionality, presentation and brand visibility.</p>
+          <p className="lead mt-6">At Inviso Bags and Packaging, we offer a diverse range of bags and packaging solutions designed for businesses, retailers, gifting and everyday applications. From customized non-woven and cotton bags to premium jute bags and specialized packaging, our focus is on delivering products that combine functionality, presentation and brand visibility.</p>
           <Link to="/about" className="btn btn-outline mt-8">About Us</Link></div>
       </div></section>
 
@@ -89,7 +89,7 @@ export default function Home() {
       <section className="band"><div className="wrap"><h2 className="h-section">Featured Products</h2><p className="lead mt-4 mb-12 max-w-2xl">A selection from across the range. Each one can carry your branding.</p><ProductGrid items={products.filter((p) => p.featured).slice(0, 8)} /></div></section>
 
       <section className="band bg-sand"><div className="wrap grid gap-12 lg:grid-cols-[1fr_2fr] lg:gap-16">
-        <h2 className="h-section">Why Choose Chirag Enterprise?</h2>
+        <h2 className="h-section">Why Choose Inviso Bags and Packaging?</h2>
         <dl className="grid gap-x-12 gap-y-9 sm:grid-cols-2">{reasons.map(([t, d]) => <div key={t} className="border-t-2 border-forest/20 pt-5"><dt className="text-xl font-bold">{t}</dt><dd className="mt-2 text-ink-soft">{d}</dd></div>)}</dl>
       </div></section>
 

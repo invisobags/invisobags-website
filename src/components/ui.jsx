@@ -16,7 +16,7 @@ export const WhatsAppIcon = ({ size = 20 }) => (
 export const Logo = ({ light }) => (
   <span className="flex items-center gap-3">
     <img src={logo} alt="" width="155" height="181" className="h-12 w-auto" />
-    <span className={`font-logo text-[1.35rem] leading-none font-semibold tracking-tight ${light ? 'text-white' : 'text-ink'}`}>Chirag Enterprise</span>
+    <span className={`font-logo flex flex-col leading-none font-semibold ${light ? 'text-white' : 'text-ink'}`}><span className="text-[1.55rem] tracking-tight">Inviso</span>{' '}<span className={`mt-1 text-[.86rem] whitespace-nowrap ${light ? 'text-white/85' : 'text-ink-soft'}`}>Bags and Packaging</span></span>
   </span>
 )
 
